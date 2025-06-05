@@ -3,13 +3,14 @@
 <package format="3">
   <name>ros_exercises</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Example nodes for Lab 1C intro to ROS.</description>
   <maintainer email="racecar@todo.todo">racecar</maintainer>
-  <license>TODO: License declaration</license>
+  <license>Apache-2.0</license>
 
-  <depend>reclpy</depend>
+  <depend>rclpy</depend>
   <depend>std_msgs</depend>
-  <depend>sensors_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>custom_msgs</depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

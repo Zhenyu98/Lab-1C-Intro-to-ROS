@@ -1,3 +1,5 @@
+"""Setup script for ros_exercises package."""
+
 from setuptools import find_packages, setup
 
 package_name = 'ros_exercises'
@@ -15,11 +17,24 @@ setup(
     zip_safe=True,
     maintainer='racecar',
     maintainer_email='racecar@todo.todo',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Example nodes for Lab 1C intro to ROS',
+    license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'simple_publisher = ros_exercises.simple_publisher:main',
+            'simple_subscriber = ros_exercises.simple_subscriber:main',
+            'fake_scan_publisher = ros_exercises.fake_scan_publisher:main',
+            'open_space_publisher = ros_exercises.open_space_publisher:main',
+            (
+                'dynamic_tf_cam_publisher = '
+                'ros_exercises.dynamic_tf_cam_publisher:main'
+            ),
+            (
+                'static_tf_cam_publisher = '
+                'ros_exercises.static_tf_cam_publisher:main'
+            ),
+            'base_link_tf_pub = ros_exercises.base_link_tf_pub:main',
         ],
     },
 )
