@@ -7,9 +7,9 @@
   <maintainer email="racecar@todo.todo">racecar</maintainer>
   <license>TODO: License declaration</license>
 
-  <depend>reclpy</depend>
+  <depend>rclpy</depend>
   <depend>std_msgs</depend>
-  <depend>sensors_msgs</depend>
+  <depend>sensor_msgs</depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
